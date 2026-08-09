@@ -1,0 +1,312 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Manaru — Dashboard</title>
+<link rel="stylesheet" href="home.css">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Sora:wght@500;600;700;800&family=Inter:wght@400;500;600;700&display=swap" rel="stylesheet">
+</head>
+<body>
+
+<!-- Mobile overlay for sidebar -->
+<div class="overlay" id="overlay"></div>
+
+<div class="app">
+
+  <!-- ============ SIDEBAR ============ -->
+  <aside class="sidebar" id="sidebar">
+    <div class="sidebar-top">
+      <a href="#" class="brand">
+        <img src="logo.jpg" alt="Manaru logo" class="brand-logo">
+        <span class="brand-name">Manaru</span>
+      </a>
+      <button class="sidebar-close" id="sidebarClose" aria-label="Close menu">
+        <svg width="20" height="20" viewBox="0 0 24 24" fill="none"><path d="M18 6L6 18M6 6l12 12" stroke="currentColor" stroke-width="2" stroke-linecap="round"/></svg>
+      </button>
+    </div>
+
+    <nav class="nav" aria-label="Main navigation">
+      <a href="#" class="nav-item is-active" data-page="Dashboard">
+        <svg class="nav-icon" viewBox="0 0 24 24" fill="none"><path d="M3 10.5L12 3l9 7.5" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"/><path d="M5 9.5V21h14V9.5" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"/></svg>
+        <span>Dashboard</span>
+      </a>
+      <a href="#" class="nav-item" data-page="Lessons">
+        <svg class="nav-icon" viewBox="0 0 24 24" fill="none"><path d="M4 5.5C4 4.67 4.67 4 5.5 4H16a2 2 0 0 1 2 2v14l-2-1.3-2 1.3-2-1.3-2 1.3-2-1.3-2 1.3V5.5Z" stroke="currentColor" stroke-width="1.8" stroke-linejoin="round"/></svg>
+        <span>Lessons</span>
+      </a>
+      <a href="#" class="nav-item" data-page="Exercises">
+        <svg class="nav-icon" viewBox="0 0 24 24" fill="none"><path d="M9 6L4 12l5 6M15 6l5 6-5 6" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"/></svg>
+        <span>Exercises</span>
+      </a>
+      <a href="#" class="nav-item" data-page="Tests">
+        <svg class="nav-icon" viewBox="0 0 24 24" fill="none"><path d="M9 12l2 2 4-4" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"/><circle cx="12" cy="12" r="9" stroke="currentColor" stroke-width="1.8"/></svg>
+        <span>Tests</span>
+      </a>
+      <a href="#" class="nav-item" data-page="Profile">
+        <svg class="nav-icon" viewBox="0 0 24 24" fill="none"><circle cx="12" cy="8" r="3.5" stroke="currentColor" stroke-width="1.8"/><path d="M4.5 20c1.4-3.6 4.4-5.5 7.5-5.5s6.1 1.9 7.5 5.5" stroke="currentColor" stroke-width="1.8" stroke-linecap="round"/></svg>
+        <span>Profile</span>
+      </a>
+      <a href="#" class="nav-item is-disabled" data-page="Projects">
+        <svg class="nav-icon" viewBox="0 0 24 24" fill="none"><path d="M3 7h18M3 7l1.5 12.5A2 2 0 0 0 6.5 21h11a2 2 0 0 0 2-1.5L21 7M3 7l1-3h16l1 3M9 11h6" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"/></svg>
+        <span>Projects</span>
+        <span class="soon-tag">Soon</span>
+      </a>
+    </nav>
+
+    <div class="sidebar-footer">
+      <div class="mini-streak">
+        <span class="mini-streak-flame">🔥</span>
+        <div>
+          <strong id="sidebarStreak">7</strong> day streak
+          <div class="mini-streak-sub">Keep it going today</div>
+        </div>
+      </div>
+    </div>
+  </aside>
+
+  <!-- ============ MAIN ============ -->
+  <div class="main">
+
+    <!-- Top bar -->
+    <header class="topbar">
+      <button class="icon-btn menu-toggle" id="menuToggle" aria-label="Open menu">
+        <svg width="22" height="22" viewBox="0 0 24 24" fill="none"><path d="M3 6h18M3 12h18M3 18h18" stroke="currentColor" stroke-width="2" stroke-linecap="round"/></svg>
+      </button>
+
+      <h1 class="topbar-title">Dashboard</h1>
+
+      <div class="topbar-search">
+        <svg width="16" height="16" viewBox="0 0 24 24" fill="none"><circle cx="11" cy="11" r="7" stroke="currentColor" stroke-width="1.8"/><path d="M20 20l-3.5-3.5" stroke="currentColor" stroke-width="1.8" stroke-linecap="round"/></svg>
+        <input type="text" placeholder="Search lessons, exercises…" aria-label="Search">
+      </div>
+
+      <div class="topbar-right">
+        <div class="pill pill-xp" title="Total experience points">
+          <span class="pill-dot">⚡</span><span id="topXp">3,240</span> XP
+        </div>
+        <div class="pill pill-streak" title="Learning streak">
+          🔥 <span id="topStreak">7</span>
+        </div>
+        <button class="icon-btn" id="notifBtn" aria-label="Notifications">
+          <svg width="20" height="20" viewBox="0 0 24 24" fill="none"><path d="M6 9a6 6 0 1 1 12 0c0 3.2 1 4.4 2 5.5H4c1-1.1 2-2.3 2-5.5Z" stroke="currentColor" stroke-width="1.8" stroke-linejoin="round"/><path d="M10 19a2 2 0 0 0 4 0" stroke="currentColor" stroke-width="1.8" stroke-linecap="round"/></svg>
+          <span class="notif-dot"></span>
+        </button>
+        <button class="avatar-btn" id="avatarBtn" aria-label="Profile menu">
+          <span class="avatar">M</span>
+        </button>
+      </div>
+    </header>
+
+    <!-- Notification dropdown -->
+    <div class="notif-panel" id="notifPanel">
+      <div class="notif-panel-title">Notifications</div>
+      <div class="notif-item">
+        <span class="notif-emoji">🎉</span>
+        <div><strong>Lesson streak saved!</strong><div class="notif-sub">You kept your 7-day streak alive.</div></div>
+      </div>
+      <div class="notif-item">
+        <span class="notif-emoji">✅</span>
+        <div><strong>Exercise completed</strong><div class="notif-sub">Easy Exercise — +10 XP earned.</div></div>
+      </div>
+      <div class="notif-item">
+        <span class="notif-emoji">📈</span>
+        <div><strong>Skill updated</strong><div class="notif-sub">Conditions moved from 68% to 75%.</div></div>
+      </div>
+    </div>
+
+    <!-- Content -->
+    <main class="content">
+
+      <!-- Hero -->
+      <section class="hero">
+        <div class="hero-text">
+          <p class="hero-eyebrow">Good morning, <span id="heroName">Manal</span> 👋</p>
+          <h2 class="hero-title">Ready to continue your Python journey?</h2>
+          <p class="hero-sub">You're 72% through <strong>Variables in Python</strong> — a few more minutes to finish it.</p>
+          <button class="btn btn-white" id="heroCta">
+            Continue Learning
+            <svg width="16" height="16" viewBox="0 0 24 24" fill="none"><path d="M5 12h14M13 6l6 6-6 6" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/></svg>
+          </button>
+        </div>
+        <div class="hero-deco" aria-hidden="true">
+          <div class="hero-orb hero-orb-1"></div>
+          <div class="hero-orb hero-orb-2"></div>
+        </div>
+      </section>
+
+      <!-- Core stats -->
+      <section class="stats-row" aria-label="Progress overview">
+        <div class="stat-card">
+          <span class="stat-icon stat-icon-xp">⚡</span>
+          <div>
+            <div class="stat-value" id="statXp">3,240</div>
+            <div class="stat-label">Total XP</div>
+          </div>
+        </div>
+        <div class="stat-card">
+          <span class="stat-icon stat-icon-level">🏅</span>
+          <div>
+            <div class="stat-value">Level <span id="statLevel">8</span></div>
+            <div class="stat-label">Current level</div>
+          </div>
+        </div>
+        <div class="stat-card">
+          <span class="stat-icon stat-icon-streak">🔥</span>
+          <div>
+            <div class="stat-value"><span id="statStreak">7</span> Days</div>
+            <div class="stat-label">Learning streak</div>
+          </div>
+        </div>
+        <div class="stat-card">
+          <span class="stat-icon stat-icon-lessons">📘</span>
+          <div>
+            <div class="stat-value" id="statLessons">48</div>
+            <div class="stat-label">Lessons completed</div>
+          </div>
+        </div>
+      </section>
+
+      <!-- Two column layout -->
+      <div class="grid-2col">
+
+        <!-- LEFT column -->
+        <div class="col-main">
+
+          <!-- Continue Learning -->
+          <section class="card card-continue">
+            <div class="card-head">
+              <h3>Continue Learning</h3>
+            </div>
+            <div class="continue-body">
+              <div class="continue-icon">🐍</div>
+              <div class="continue-info">
+                <div class="continue-lesson-name">Variables in Python</div>
+                <p class="continue-desc">Learn how variables store and work with data in Python — the foundation for everything that follows.</p>
+                <div class="progress-track continue-progress">
+                  <div class="progress-fill" style="width:72%"></div>
+                </div>
+                <div class="continue-meta">
+                  <span>72% complete</span>
+                  <span>18 / 25 steps</span>
+                </div>
+              </div>
+            </div>
+            <button class="btn btn-primary btn-block" id="continueBtn">Continue Lesson</button>
+          </section>
+
+          <!-- Today's Tasks -->
+          <section class="card">
+            <div class="card-head">
+              <h3>Today's Tasks</h3>
+              <span class="card-head-sub" id="taskCount">1 / 3 done</span>
+            </div>
+            <ul class="task-list" id="taskList">
+              <li class="task" data-xp="10" data-done="true">
+                <button class="task-check" aria-label="Mark task complete"></button>
+                <div class="task-info">
+                  <div class="task-name">Easy Exercise</div>
+                  <div class="task-sub">Variables &amp; simple output</div>
+                </div>
+                <span class="task-xp">+10 XP</span>
+              </li>
+              <li class="task" data-xp="20" data-done="false">
+                <button class="task-check" aria-label="Mark task complete"></button>
+                <div class="task-info">
+                  <div class="task-name">Medium Exercise</div>
+                  <div class="task-sub">Working with data types</div>
+                </div>
+                <span class="task-xp">+20 XP</span>
+              </li>
+              <li class="task" data-xp="30" data-done="false">
+                <button class="task-check" aria-label="Mark task complete"></button>
+                <div class="task-info">
+                  <div class="task-name">Hard Challenge</div>
+                  <div class="task-sub">Multi-step variable logic</div>
+                </div>
+                <span class="task-xp">+30 XP</span>
+              </li>
+            </ul>
+            <button class="btn btn-secondary btn-block" id="startExercisesBtn">Start Exercises</button>
+          </section>
+
+          <!-- Skill Progress -->
+          <section class="card">
+            <div class="card-head">
+              <h3>Your Python Skills</h3>
+              <span class="card-head-sub">Assessed progress</span>
+            </div>
+            <p class="skill-note">This reflects what Manaru has observed from your lessons and exercises so far — not a fixed exam score. It updates as you keep practicing.</p>
+            <div class="skill-list" id="skillList"><!-- injected by script.js --></div>
+          </section>
+
+        </div>
+
+        <!-- RIGHT column -->
+        <div class="col-side">
+
+          <!-- Weekly Activity -->
+          <section class="card">
+            <div class="card-head">
+              <h3>Weekly Activity</h3>
+            </div>
+            <div class="week-grid" id="weekGrid"><!-- injected by script.js --></div>
+            <div class="week-legend">
+              <span><i class="dot dot-lessons"></i>Lessons</span>
+              <span><i class="dot dot-exercises"></i>Exercises</span>
+              <span><i class="dot dot-xp"></i>XP earned</span>
+            </div>
+          </section>
+
+          <!-- Learning Streak -->
+          <section class="card card-streak">
+            <div class="streak-flame">🔥</div>
+            <div>
+              <div class="streak-title"><span id="streakDays">7</span> day streak</div>
+              <p class="streak-sub">Keep going! You're building a strong learning habit.</p>
+            </div>
+          </section>
+
+          <!-- Quick Actions -->
+          <section class="card">
+            <div class="card-head">
+              <h3>Quick Actions</h3>
+            </div>
+            <div class="quick-actions">
+              <button class="quick-action" data-action="continue">
+                <span class="qa-icon">▶️</span> Continue Lesson
+              </button>
+              <button class="quick-action" data-action="practice">
+                <span class="qa-icon">🧩</span> Practice Exercises
+              </button>
+              <button class="quick-action" data-action="skills">
+                <span class="qa-icon">📊</span> Review Skills
+              </button>
+              <button class="quick-action" data-action="placement" disabled>
+                <span class="qa-icon">🎯</span> Take Placement Test
+                <span class="soon-tag">Soon</span>
+              </button>
+            </div>
+          </section>
+
+          <!-- Projects Coming Soon -->
+          <section class="card card-soon">
+            <div class="soon-icon">🛠️</div>
+            <div class="soon-title">Projects</div>
+            <p class="soon-desc">Project-based learning will be available in a future Manaru update.</p>
+          </section>
+
+        </div>
+      </div>
+
+    </main>
+  </div>
+</div>
+
+<!-- Toast -->
+<div class="toast" id="toast"></div>
+
+<script src="home.js"></script>
+</body>
+</html>

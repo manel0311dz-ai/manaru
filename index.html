@@ -1,0 +1,634 @@
+<!DOCTYPE html>
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>manaru</title>
+  <link rel="stylesheet" href="styles.css">
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+</head>
+<body>
+
+  <!-- ===== Navbar ===== -->
+  <div class="floating-navbar">
+    <a href="#" class="nav-brand">
+      <img src="logo.jpg" alt="Logo">
+      manaru
+    </a>
+
+    <div class="nav-links">
+  <a href="#why-manaru">Why Manaru</a>
+  <a href="#features">Features</a>
+  <a href="#contact">Contact</a>
+    </div>
+    <a href="#" class="get-started-btn">Get Started</a>
+  </div>
+
+  <!-- ===== Hero + Sign-in form ===== -->
+  <div class="page-container">
+
+    <div class="image-section">
+      <img src="one.jpg" alt="Background">
+
+      <div class="hero-text">
+        <h1>Learn Python.<br>Build Projects.</h1>
+        <p>
+          Start with Python, build real-world projects,
+          and unlock more in-demand skills to shape your future.
+        </p>
+      </div>
+
+      <div class="code-box">
+        <div class="box-header">
+          <span class="file-name">main.py</span>
+          <div class="window-dots">
+            <span class="dot red"></span>
+            <span class="dot yellow"></span>
+            <span class="dot green"></span>
+          </div>
+        </div>
+        <pre><code>def calculate_xp(lessons, streak):
+    bonus = streak * 10
+    return lessons * 50 + bonus
+
+my_xp = calculate_xp(12, 7)
+print(f"🏆 XP: {my_xp}")</code></pre>
+
+      </div>
+    </div>
+
+    <div class="form-section">
+      <form class="form">
+        <p class="form-title">Sign in to your account</p>
+
+<div class="input-container">
+  <input type="email" required>
+  <span>Enter email</span>
+</div>
+
+
+
+<div class="input-container">
+  <input type="password" required id="loginPassword">
+  <span>Enter password</span>
+</div>
+
+        <button type="submit" class="submit">Sign in</button>
+
+       <p class="signin">Don't have an account? <a href="signin.html">Sign up</a></p>
+      </form>
+    </div>
+
+  </div>
+
+  <!-- ===== Why Manaru section ===== -->
+  <section id="why-manaru" class="why-manaru-section">
+    <div class="text">
+      <h2>Why we built <span>Manaru</span></h2>
+      <p>
+        We noticed a gap: people spend years in education and work yet still struggle
+        to answer what am I actually good at? Manaru was born to bridge that gap with
+        precision, care, and zero fluff.
+      </p>
+    </div>
+
+    <!-- المستطيلات الثلاثة -->
+    <div class="features-container">
+
+      <div class="feature-box">
+        <div class="feature-icon">🔍</div>
+        <div class="feature-content">
+          <h3>You deserve clarity</h3>
+          <p>Most people go through life unsure of what they are actually good at. We built Manaru to change that — starting with honest, structured discovery.</p>
+        </div>
+      </div>
+
+      <div class="feature-box">
+        <div class="feature-icon">📊</div>
+        <div class="feature-content">
+          <h3>Assessment without judgment</h3>
+          <p>There are no wrong answers. Our assessments surface your real level in any skill so you can build from truth, not assumption.</p>
+        </div>
+      </div>
+
+      <div class="feature-box">
+        <div class="feature-icon">📈</div>
+        <div class="feature-content">
+          <h3>A roadmap that is yours</h3>
+          <p>Generic advice does not work. Manaru generates a development plan calibrated to your current level, your goals, and your pace.</p>
+        </div>
+      </div>
+
+    </div>
+
+    <section>
+      <div class="why-right-side">
+        <img src="page2.jpg" alt="Manaru feature">
+
+        <div class="image-overlay-box">
+          <div class="overlay-text-group">
+            <span class="overlay-tag">BUILT FOR EVERYONE</span>
+            <p>Whether you are a student, a professional, or just curious — Manaru meets you exactly where you are.</p>
+          </div>
+
+          <div class="people-icon">
+            👥
+          </div>
+        </div>
+      </div>
+    </section>
+  </section>
+
+  <!-- ===== Features section ===== -->
+ <section id="features" class="features-section">
+
+    <div class="features-header">
+      <h2>Built different.<br>Designed for <span>you.</span></h2>
+      <p>Manaru adapts to you. Learn your way, track your progress, and build real skills with clarity and confidence.</p>
+    </div>
+
+    <!-- كارت الـ Roadmap الرئيسي -->
+    <div class="feature-card signature-card">
+      <div class="card-left">
+        <div class="icon-box">
+          <i class="fa-solid fa-map"></i>
+        </div>
+        <div class="card-text">
+          <span class="feature-tag">SIGNATURE FEATURE</span>
+          <h3>Your personal roadmap</h3>
+          <p>After assessment, Manaru generates a step-by-step learning path tailored to your exact gaps and goals — not a generic curriculum.</p>
+        </div>
+      </div>
+      <div class="card-right-stat">
+        <span class="stat-num">100%</span>
+        <span class="stat-label">PERSONALISED</span>
+      </div>
+    </div>
+
+    <!-- كارتين جنب لجنب -->
+    <div class="features-grid-2">
+
+      <div class="feature-card">
+        <div class="icon-box">
+          <i class="fa-solid fa-users"></i>
+        </div>
+        <span class="feature-tag">FOR EVERYONE</span>
+        <h3>No prerequisites</h3>
+        <p>From complete beginners to seasoned experts — Manaru calibrates to where you actually are, not where you think you should be.</p>
+      </div>
+
+      <div class="feature-card">
+        <div class="icon-box">
+          <i class="fa-solid fa-chart-column"></i>
+        </div>
+        <span class="feature-tag">MARKET INSIGHT</span>
+        <h3>Compare with the market</h3>
+        <p>See how your skills stack up against current job market demand — know exactly what to develop to stay competitive.</p>
+      </div>
+
+    </div>
+
+
+    <!-- كارت Growth -->
+    <div class="feature-card growth-card">
+      <div class="card-left">
+        <div class="icon-box">
+          <i class="fa-solid fa-chart-line"></i>
+        </div>
+        <div class="card-text">
+          <span class="feature-tag">LONG-TERM</span>
+          <h3>Growth that compounds</h3>
+          <p>Track your progress over time. Every reassessment shows you how far you've come and recalibrates your roadmap for the next stage.</p>
+        </div>
+      </div>
+      <div class="card-right-infinity">
+        <i class="fa-solid fa-infinity"></i>
+        <span class="stat-label">CONTINUOUS GROWTH</span>
+
+
+</div>
+      </div>
+    </div> 
+
+<div class="manaru-widget">
+  <style>
+    .manaru-widget {
+      width: 100%;
+      height: 100%;
+      min-height: 620px;
+      position: relative;
+      display: flex;
+      margin-top: -880px;
+      margin-left: 128%;
+      padding: 20px 20px 40px 30px;
+      box-sizing: border-box;
+      font-family: 'Segoe UI', Tahoma, Arial, sans-serif;
+      overflow: visible;
+    }
+    .manaru-widget * { box-sizing: border-box; }
+
+    .manaru-widget .mw-card {
+      width: 100%;
+      max-width: 380px;
+      background: #00014e1a;
+      border-radius: 30px;
+      box-shadow: 0 25px 50px -15px rgba(10, 21, 80, 0.808), 0 0 0 1px rgba(10,20,80,0.05);
+      padding: 24px;
+      position: relative;
+      z-index: 2;
+      max-height: 560px;
+      overflow-y: auto;
+    }
+    .manaru-widget .mw-card::-webkit-scrollbar { width: 5px; }
+    .manaru-widget .mw-card::-webkit-scrollbar-thumb { background: #e2e5f0; border-radius: 10px; }
+
+    .manaru-widget .mw-head { margin-bottom: 16px; }
+    .manaru-widget .mw-eyebrow { font-size: 10.5px; font-weight: 800; letter-spacing: 1.2px; color: #4d6bff; }
+    .manaru-widget .mw-head h3 { font-size: 18px; color: #0a1a5c; margin: 6px 0 6px 0; font-weight: 800; line-height: 1.3; }
+    .manaru-widget .mw-head p { font-size: 12px; color: #8a90b5; line-height: 1.5; }
+
+    .manaru-widget .mw-block { margin-bottom: 14px; }
+    .manaru-widget .mw-label { display: block; font-size: 11px; font-weight: 700; color: #33396b; margin-bottom: 8px; }
+
+    .manaru-widget .mw-chip-group { display: flex; flex-wrap: wrap; gap: 7px; }
+    .manaru-widget .mw-chip {
+      font-size: 11.5px; font-weight: 600; color: #6a71a0; background: #f2f3f9;
+      border: 1.5px solid transparent; padding: 7px 12px; border-radius: 20px;
+      cursor: pointer; transition: all .18s ease; white-space: nowrap;
+    }
+    .manaru-widget .mw-chip:hover { background: #e6e9f7; }
+    .manaru-widget .mw-chip.active { background: #eef1ff; color: #1230a8; border-color: #1230a8; }
+
+    .manaru-widget .mw-generate-btn {
+      width: 100%; margin-top: 6px; background: linear-gradient(90deg, #0a1a5c, #1230a8);
+      color: #fff; border: none; border-radius: 14px; padding: 12px 16px;
+      font-size: 13px; font-weight: 700; cursor: pointer; display: flex;
+      align-items: center; justify-content: center; gap: 8px;
+      transition: transform .15s ease, box-shadow .15s ease;
+    }
+    .manaru-widget .mw-generate-btn:hover { transform: translateY(-1px); box-shadow: 0 10px 20px -8px rgba(18,48,168,0.5); }
+    .manaru-widget .mw-generate-btn:active { transform: translateY(0); }
+    .manaru-widget .mw-generate-btn svg { width: 12px; height: 12px; transition: transform .15s ease; }
+    .manaru-widget .mw-generate-btn:hover svg { transform: translateX(3px); }
+
+    .manaru-widget .mw-ai-bubble {
+      display: none; align-items: flex-start; gap: 10px; margin-top: 16px;
+      padding: 11px 13px; background: #f6f7fd; border-radius: 14px; border: 1px solid #eef0fb;
+    }
+    .manaru-widget .mw-ai-bubble.show { display: flex; }
+    .manaru-widget .mw-ai-avatar {
+      width: 24px; height: 24px; border-radius: 50%;
+      background: linear-gradient(135deg,#1230a8,#4d6bff);
+      display: flex; align-items: center; justify-content: center; flex-shrink: 0;
+      color: #fff; font-size: 12px;
+    }
+    .manaru-widget .mw-ai-text { font-size: 12px; color: #33396b; line-height: 1.5; min-height: 16px; }
+    .manaru-widget .mw-ai-text .mw-cursor {
+      display: inline-block; width: 2px; height: 11px; background: #1230a8;
+      margin-left: 2px; animation: mwBlink 0.8s steps(1) infinite; vertical-align: middle;
+    }
+    @keyframes mwBlink { 50% { opacity: 0; } }
+
+    .manaru-widget .mw-result {
+      max-height: 0; opacity: 0; overflow: hidden;
+      transition: max-height .5s ease, opacity .4s ease, margin-top .4s ease;
+    }
+    .manaru-widget .mw-result.show { max-height: 400px; opacity: 1; margin-top: 16px; }
+
+    .manaru-widget .mw-result-top {
+      display: flex; align-items: center; gap: 12px; padding-bottom: 12px;
+      border-bottom: 1px dashed #eef0f6; margin-bottom: 8px;
+    }
+
+    .manaru-widget .mw-ring-wrap { position: relative; width: 54px; height: 54px; flex-shrink: 0; }
+    .manaru-widget .mw-ring { width: 54px; height: 54px; transform: rotate(-90deg); }
+    .manaru-widget .mw-ring-bg { fill: none; stroke: #eef0f6; stroke-width: 8; }
+    .manaru-widget .mw-ring-fill {
+      fill: none; stroke: #1230a8; stroke-width: 8; stroke-linecap: round;
+      stroke-dasharray: 213.6; stroke-dashoffset: 213.6; transition: stroke-dashoffset 1s ease;
+    }
+    .manaru-widget .mw-ring-label {
+      position: absolute; top: 50%; left: 50%; transform: translate(-50%, -50%);
+      font-size: 11px; font-weight: 800; color: #0a1a5c;
+    }
+
+    .manaru-widget .mw-result-meta { display: flex; flex-direction: column; gap: 3px; min-width: 0; }
+    .manaru-widget .mw-result-title { font-size: 13px; font-weight: 800; color: #0a1a5c; }
+    .manaru-widget .mw-result-duration { font-size: 11px; color: #8a90b5; }
+
+    .manaru-widget .mw-result-steps { display: flex; flex-direction: column; gap: 4px; }
+    .manaru-widget .mw-r-step {
+      display: flex; align-items: center; gap: 9px; padding: 7px 6px; border-radius: 8px;
+      font-size: 11.5px; color: #33396b; opacity: 0; transform: translateY(6px);
+      animation: mwStepIn .35s ease forwards;
+    }
+    .manaru-widget .mw-r-step svg { width: 13px; height: 13px; color: #4d6bff; flex-shrink: 0; }
+    @keyframes mwStepIn { to { opacity: 1; transform: translateY(0); } }
+
+    .manaru-widget .mw-badge {
+      position: absolute; background: #fff; border-radius: 14px;
+      box-shadow: 0 15px 30px -10px rgba(10,20,80,0.22); padding: 11px 15px;
+      font-size: 12px; z-index: 3; pointer-events: none;
+    }
+    .manaru-widget .mw-badge-1 { top: 24px; left: 12px; }
+    .manaru-widget .mw-badge-n { font-weight: 800; font-size: 17px; color: #0a1a5c; }
+    .manaru-widget .mw-badge-l { color: #8a90b5; font-size: 10px; }
+    .manaru-widget .mw-badge-2 { bottom: 24px; right: 16px; }
+    @media (max-width: 900px) {
+      .manaru-widget { min-height: 480px; padding: 24px 16px; }
+      .manaru-widget .mw-badge { display: none; }
+      .manaru-widget .mw-card { max-width: 100%; }
+    }
+  </style>
+
+  <div class="mw-card">
+    <div class="mw-head">
+      <span class="mw-eyebrow">TRY IT YOURSELF</span>
+      <h3>See your roadmap in seconds</h3>
+      <p>Answer 2 quick questions and watch Manaru build your path live.</p>
+    </div>
+
+    <div class="mw-block">
+      <span class="mw-label">01 — What do you want to learn?</span>
+      <div class="mw-chip-group" id="mwGoalChips">
+        <button type="button" class="mw-chip active" data-goal="frontend">Frontend Dev</button>
+      </div>
+    </div>
+
+    <div class="mw-block">
+      <span class="mw-label">02 — Your current level</span>
+      <div class="mw-chip-group" id="mwLevelChips">
+        <button type="button" class="mw-chip active" data-level="beginner">Beginner</button>
+        <button type="button" class="mw-chip" data-level="intermediate">Intermediate</button>
+        <button type="button" class="mw-chip" data-level="advanced">Advanced</button>
+      </div>
+    </div>
+
+    <button type="button" class="mw-generate-btn" id="mwGenerateBtn">
+      <span>Generate my roadmap</span>
+      <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"><line x1="5" y1="12" x2="19" y2="12"></line><polyline points="12 5 19 12 12 19"></polyline></svg>
+    </button>
+
+    <div class="mw-ai-bubble" id="mwAiBubble">
+      <div class="mw-ai-avatar">✦</div>
+      <div class="mw-ai-text" id="mwAiText"></div>
+    </div>
+
+    <div class="mw-result" id="mwResult">
+      <div class="mw-result-top">
+        <div class="mw-ring-wrap">
+          <svg viewBox="0 0 80 80" class="mw-ring">
+            <circle cx="40" cy="40" r="34" class="mw-ring-bg"/>
+            <circle cx="40" cy="40" r="34" class="mw-ring-fill" id="mwRingFill"/>
+          </svg>
+          <div class="mw-ring-label" id="mwRingLabel">0%</div>
+        </div>
+        <div class="mw-result-meta">
+          <span class="mw-result-title" id="mwResultTitle">—</span>
+          <span class="mw-result-duration" id="mwResultDuration">—</span>
+        </div>
+      </div>
+      <div class="mw-result-steps" id="mwResultSteps"></div>
+    </div>
+  </div>
+
+</div>
+
+<script>
+(function () {
+  var MW_DATA = {
+    frontend: {
+      label: "Frontend Dev",
+      beginner:     { title: "Frontend Path · Beginner",     duration: "Est. 5 months",  progress: 12, steps: ["HTML & CSS Basics", "JavaScript Fundamentals", "Responsive Design", "Intro to React"] },
+      intermediate: { title: "Frontend Path · Intermediate", duration: "Est. 3 months",  progress: 45, steps: ["React Fundamentals", "State Management", "API Integration", "Testing Basics"] },
+      advanced:     { title: "Frontend Path · Advanced",     duration: "Est. 6 weeks",   progress: 78, steps: ["Performance Optimization", "Advanced Patterns", "System Design", "Team Leadership"] }
+    },
+    data: {
+      label: "Data Science",
+      beginner:     { title: "Data Science · Beginner",      duration: "Est. 6 months",  progress: 8,  steps: ["Python Basics", "Statistics 101", "Data Cleaning", "Intro to Pandas"] },
+      intermediate: { title: "Data Science · Intermediate",  duration: "Est. 4 months",  progress: 38, steps: ["Data Wrangling", "Visualization", "ML Fundamentals", "SQL for Analysis"] },
+      advanced:     { title: "Data Science · Advanced",      duration: "Est. 2 months",  progress: 70, steps: ["Deep Learning", "Model Deployment", "MLOps", "Research Methods"] }
+    },
+    design: {
+      label: "UI/UX Design",
+      beginner:     { title: "UI/UX Path · Beginner",        duration: "Est. 4 months",  progress: 15, steps: ["Design Principles", "Color & Typography", "Figma Basics", "Wireframing"] },
+      intermediate: { title: "UI/UX Path · Intermediate",    duration: "Est. 2 months",  progress: 50, steps: ["Prototyping", "User Research", "Design Systems", "Usability Testing"] },
+      advanced:     { title: "UI/UX Path · Advanced",        duration: "Est. 5 weeks",   progress: 82, steps: ["Portfolio Case Studies", "Design Leadership", "Cross-team Collab", "Mentorship"] }
+    }
+  };
+
+  var mwSelectedGoal = "frontend";
+  var mwSelectedLevel = "beginner";
+
+  var mwGoalChips = document.querySelectorAll('#mwGoalChips .mw-chip');
+  var mwLevelChips = document.querySelectorAll('#mwLevelChips .mw-chip');
+  var mwGenerateBtn = document.getElementById('mwGenerateBtn');
+  var mwAiBubble = document.getElementById('mwAiBubble');
+  var mwAiText = document.getElementById('mwAiText');
+  var mwResult = document.getElementById('mwResult');
+  var mwResultTitle = document.getElementById('mwResultTitle');
+  var mwResultDuration = document.getElementById('mwResultDuration');
+  var mwResultSteps = document.getElementById('mwResultSteps');
+  var mwRingFill = document.getElementById('mwRingFill');
+  var mwRingLabel = document.getElementById('mwRingLabel');
+
+  var checkSvg = '<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"><polyline points="20 6 9 17 4 12"></polyline></svg>';
+
+  mwGoalChips.forEach(function (chip) {
+    chip.addEventListener('click', function () {
+      mwGoalChips.forEach(function (c) { c.classList.remove('active'); });
+      chip.classList.add('active');
+      mwSelectedGoal = chip.getAttribute('data-goal');
+    });
+  });
+
+  mwLevelChips.forEach(function (chip) {
+    chip.addEventListener('click', function () {
+      mwLevelChips.forEach(function (c) { c.classList.remove('active'); });
+      chip.classList.add('active');
+      mwSelectedLevel = chip.getAttribute('data-level');
+    });
+  });
+
+  function mwTypeWriter(el, text, speed) {
+    el.innerHTML = '';
+    var i = 0;
+    var cursor = document.createElement('span');
+    cursor.className = 'mw-cursor';
+    el.appendChild(cursor);
+
+    function tick() {
+      if (i < text.length) {
+        cursor.insertAdjacentText('beforebegin', text.charAt(i));
+        i++;
+        setTimeout(tick, speed);
+      } else {
+        cursor.remove();
+      }
+    }
+    tick();
+  }
+
+  function mwAnimateRing(target) {
+    var circumference = 213.6;
+    var offset = circumference - (target / 100) * circumference;
+    mwRingFill.style.strokeDashoffset = circumference;
+    requestAnimationFrame(function () {
+      mwRingFill.style.strokeDashoffset = offset;
+    });
+
+    var current = 0;
+    var step = Math.max(1, Math.round(target / 30));
+    var interval = setInterval(function () {
+      current += step;
+      if (current >= target) { current = target; clearInterval(interval); }
+      mwRingLabel.textContent = current + '%';
+    }, 20);
+  }
+
+  if (mwGenerateBtn) {
+    mwGenerateBtn.addEventListener('click', function () {
+      var track = MW_DATA[mwSelectedGoal][mwSelectedLevel];
+      var goalLabel = MW_DATA[mwSelectedGoal].label;
+
+      mwResult.classList.remove('show');
+      mwAiBubble.classList.remove('show');
+      mwResultSteps.innerHTML = '';
+
+      mwGenerateBtn.disabled = true;
+      mwGenerateBtn.style.opacity = '0.7';
+
+      mwAiBubble.classList.add('show');
+      var msg = "Got it — based on your " + mwSelectedLevel + " level in " + goalLabel + ", here's a path built for you:";
+      mwTypeWriter(mwAiText, msg, 14);
+
+      var typingDuration = msg.length * 14 + 300;
+      setTimeout(function () {
+        mwResultTitle.textContent = track.title;
+        mwResultDuration.textContent = track.duration;
+
+        mwResultSteps.innerHTML = track.steps.map(function (s, i) {
+          return '<div class="mw-r-step" style="animation-delay:' + (i * 0.12) + 's">' + checkSvg + '<span>' + s + '</span></div>';
+        }).join('');
+
+        mwResult.classList.add('show');
+        mwAnimateRing(track.progress);
+
+        mwGenerateBtn.disabled = false;
+        mwGenerateBtn.style.opacity = '1';
+      }, typingDuration);
+    });
+
+    setTimeout(function () { mwGenerateBtn.click(); }, 500);
+  }
+})();
+</script>
+   
+  </section>
+<div id="contact" class="split">
+  <div class="panel-photo">
+    <div class="panel-quote">
+      <p>We read every message personally  and we typically respond within 24 hours.</p>
+      <div class="meta">Support Team</div>
+    </div>
+  </div>
+
+  <div class="panel-content">
+    <div class="content-inner">
+      <div class="eyebrow">Get in touch</div>
+      <h1>We are <span>here for you.</span></h1>
+      <p class="sub">Reach out through any channel that suits you. We typically respond within 24 hours.</p>
+
+      <div class="cards">
+        <div class="card">
+          <div class="icon">
+            <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M4 4h16v16H4z"/><path d="M22 6l-10 7L2 6"/></svg>
+          </div>
+          <div>
+            <div class="label">Email</div>
+ <div class="title">
+      <a href="mailto:manel0311dz@gmail.com">
+        manel0311dz@gmail.com
+      </a>
+    </div>
+
+    <div class="desc">
+      For general inquiries, feedback, or anything else — drop us a message.
+    </div>
+  </div>
+
+  <div class="cta">
+    <a href="mailto:manel0311dz@gmail.com">
+      Send Email
+    </a>
+    <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+      <path d="M5 12h14M13 6l6 6-6 6"/>
+    </svg>
+  </div>
+</div>
+
+        <div class="card">
+          <div class="icon">
+            <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><circle cx="12" cy="12" r="9"/><path d="M8 12h8M12 8v8"/></svg>
+          </div>
+          <div>
+            <div class="label">Support</div>
+<a href="https://buymeacoffee.com/manel0311dv" target="_blank">
+            <div class="desc"> Hi! I'm a 15-year-old solo developer building Manaru to help beginners learn coding for free. If you like the platform and want to support its hosting costs, you can buy me a coffee!</div>
+          </div>
+          <div class="cta">Buy Me a Coffee ☕
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M5 12h14M13 6l6 6-6 6"/></svg>
+          </div>
+        </div>
+
+        <div class="card">
+          <div class="icon">
+            <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M23 3a10.9 10.9 0 0 1-3.14 1.53A4.48 4.48 0 0 0 22.4.36a9 9 0 0 1-2.83 1.08 4.52 4.52 0 0 0-7.7 4.13A12.84 12.84 0 0 1 2.6 1.15a4.5 4.5 0 0 0 1.4 6.04A4.4 4.4 0 0 1 1.9 6.6v.06a4.52 4.52 0 0 0 3.62 4.43 4.5 4.5 0 0 1-2.04.08 4.53 4.53 0 0 0 4.22 3.14A9.07 9.07 0 0 1 1 16.4a12.8 12.8 0 0 0 6.92 2.03c8.3 0 12.85-6.88 12.85-12.85 0-.2 0-.39-.02-.58A9.2 9.2 0 0 0 23 3z"/></svg>
+          </div>
+          <div>
+<a href="https://x.com/mano03dz" target="_blank" class="social-link">
+    <div class="label">Twitter / X</div>
+    <div class="title">@mano03dz</div>
+    <div class="desc">Follow us for updates, skill tips, and community conversations.</div>
+</a>
+          </div>
+          <div class="cta">Follow us
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M5 12h14M13 6l6 6-6 6"/></svg>
+          </div>
+        </div>
+      </div>
+
+<form action="https://formspree.io/f/mdenozrp" method="POST">
+  <div class="row">
+    <div>
+      <label>Name</label>
+      <input type="text" name="name" placeholder="Manel Kobbi" required>
+    </div>
+    <div>
+      <label>Email</label>
+      <input type="email" name="email" placeholder="manel1103dz@gmail.com" required>
+    </div>
+  </div>
+
+  <label>Message</label>
+  <textarea name="message" placeholder="Tell us what you have in mind..." required></textarea>
+
+  <button type="submit" class="submit">Send Message</button>
+</form>
+    </div>
+  </div>
+<script src="https://cdn.jsdelivr.net/npm/@supabase/supabase-js@2"></script>
+<script src="supabase.js"></script>
+<script>
+  document.querySelector('form.form').addEventListener('submit', async function(e) {
+    e.preventDefault();
+
+    const email    = document.getElementById('loginEmail').value;
+    const password = document.getElementById('loginPassword').value;
+
+    await signInUser(email, password);
+  });
+  
+</script>
+
+</body>
+</html>

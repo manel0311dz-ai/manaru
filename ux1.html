@@ -1,0 +1,275 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Manaru — Build your learning path</title>
+<link rel="stylesheet" href="styles2.css">
+</head>
+<body>
+
+<div class="page">
+
+  <!-- LEFT SIDE -->
+  <aside class="side side--intro">
+    <div class="side__bg" style="background-image:url('one.jpg');"></div>
+    <div class="side__overlay"></div>
+    <div class="side__glow side__glow--a"></div>
+    <div class="side__glow side__glow--b"></div>
+
+    <div class="side__inner">
+      <div class="brand">
+        <img src="logo.jpg" alt="Manaru" class="brand__logo">
+        <span class="brand__name">manaru</span>
+      </div>
+
+      <div class="intro">
+        <h1 class="intro__title">Let's build your<br>learning path.</h1>
+        <p class="intro__desc">
+          Answer a few quick questions so Manaru can personalize your
+          Python learning experience and recommend a study plan that
+          fits your goals and schedule.
+        </p>
+      </div>
+
+      <div class="tracker" id="tracker">
+
+        <div class="track-card" data-track="age">
+          <div class="track-card__ring">
+            <svg viewBox="0 0 36 36" class="track-card__ring-svg">
+              <circle class="track-card__ring-bg" cx="18" cy="18" r="15.9"></circle>
+              <circle class="track-card__ring-fg" cx="18" cy="18" r="15.9"></circle>
+            </svg>
+            <span class="track-card__icon">👤</span>
+            <span class="track-card__check">
+              <svg viewBox="0 0 24 24" fill="none"><path d="M5 12.5l4.5 4.5L19 7" stroke="currentColor" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round"/></svg>
+            </span>
+          </div>
+          <div class="track-card__body">
+            <h3 class="track-card__title">Your Age</h3>
+            <p class="track-card__desc">Used to personalize your learning journey.</p>
+          </div>
+        </div>
+
+        <div class="track-card" data-track="level">
+          <div class="track-card__ring">
+            <svg viewBox="0 0 36 36" class="track-card__ring-svg">
+              <circle class="track-card__ring-bg" cx="18" cy="18" r="15.9"></circle>
+              <circle class="track-card__ring-fg" cx="18" cy="18" r="15.9"></circle>
+            </svg>
+            <span class="track-card__icon">💻</span>
+            <span class="track-card__check">
+              <svg viewBox="0 0 24 24" fill="none"><path d="M5 12.5l4.5 4.5L19 7" stroke="currentColor" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round"/></svg>
+            </span>
+          </div>
+          <div class="track-card__body">
+            <h3 class="track-card__title">Python Level</h3>
+            <p class="track-card__desc">Helps Manaru start at the correct difficulty.</p>
+          </div>
+        </div>
+
+        <div class="track-card" data-track="goal">
+          <div class="track-card__ring">
+            <svg viewBox="0 0 36 36" class="track-card__ring-svg">
+              <circle class="track-card__ring-bg" cx="18" cy="18" r="15.9"></circle>
+              <circle class="track-card__ring-fg" cx="18" cy="18" r="15.9"></circle>
+            </svg>
+            <span class="track-card__icon">🎯</span>
+            <span class="track-card__check">
+              <svg viewBox="0 0 24 24" fill="none"><path d="M5 12.5l4.5 4.5L19 7" stroke="currentColor" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round"/></svg>
+            </span>
+          </div>
+          <div class="track-card__body">
+            <h3 class="track-card__title">Learning Goal</h3>
+            <p class="track-card__desc">Allows Manaru to recommend the right path.</p>
+          </div>
+        </div>
+
+        <div class="track-card" data-track="time">
+          <div class="track-card__ring">
+            <svg viewBox="0 0 36 36" class="track-card__ring-svg">
+              <circle class="track-card__ring-bg" cx="18" cy="18" r="15.9"></circle>
+              <circle class="track-card__ring-fg" cx="18" cy="18" r="15.9"></circle>
+            </svg>
+            <span class="track-card__icon">⏰</span>
+            <span class="track-card__check">
+              <svg viewBox="0 0 24 24" fill="none"><path d="M5 12.5l4.5 4.5L19 7" stroke="currentColor" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round"/></svg>
+            </span>
+          </div>
+          <div class="track-card__body">
+            <h3 class="track-card__title">Daily Study Time</h3>
+            <p class="track-card__desc">Creates a realistic study schedule.</p>
+          </div>
+        </div>
+
+        <div class="track-card" data-track="schedule">
+          <div class="track-card__ring">
+            <svg viewBox="0 0 36 36" class="track-card__ring-svg">
+              <circle class="track-card__ring-bg" cx="18" cy="18" r="15.9"></circle>
+              <circle class="track-card__ring-fg" cx="18" cy="18" r="15.9"></circle>
+            </svg>
+            <span class="track-card__icon">🌙</span>
+            <span class="track-card__check">
+              <svg viewBox="0 0 24 24" fill="none"><path d="M5 12.5l4.5 4.5L19 7" stroke="currentColor" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round"/></svg>
+            </span>
+          </div>
+          <div class="track-card__body">
+            <h3 class="track-card__title">Preferred Study Time</h3>
+            <p class="track-card__desc">Schedules lessons when you're most productive.</p>
+          </div>
+        </div>
+
+        <div class="track-card" data-track="assistant">
+          <div class="track-card__ring">
+            <svg viewBox="0 0 36 36" class="track-card__ring-svg">
+              <circle class="track-card__ring-bg" cx="18" cy="18" r="15.9"></circle>
+              <circle class="track-card__ring-fg" cx="18" cy="18" r="15.9"></circle>
+            </svg>
+            <span class="track-card__icon">🤖</span>
+            <span class="track-card__check">
+              <svg viewBox="0 0 24 24" fill="none"><path d="M5 12.5l4.5 4.5L19 7" stroke="currentColor" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round"/></svg>
+            </span>
+          </div>
+          <div class="track-card__body">
+            <h3 class="track-card__title">AI Assistant</h3>
+            <p class="track-card__desc">Enable the Manaru AI learning assistant.</p>
+          </div>
+        </div>
+
+      </div>
+
+      <div class="overall-progress">
+        <div class="overall-progress__bar">
+          <div class="overall-progress__fill" id="overallFill"></div>
+        </div>
+        <span class="overall-progress__label" id="overallLabel">0 of 6 completed</span>
+      </div>
+    </div>
+  </aside>
+
+  <!-- RIGHT SIDE -->
+  <main class="side side--form">
+    <div class="form-wrap">
+
+      <header class="form-header">
+        <h2 class="form-header__title">Tell us about yourself</h2>
+        <p class="form-header__subtitle">Answer these questions to personalize your learning experience.</p>
+      </header>
+
+      <form class="questions" id="onboardForm">
+
+        <!-- Q1 -->
+        <div class="q" data-question="age">
+          <label class="q__label">How old are you?</label>
+          <div class="dropdown" data-dropdown="age">
+            <button type="button" class="dropdown__trigger">
+              <span class="dropdown__value">Select your age range</span>
+              <svg class="dropdown__arrow" viewBox="0 0 24 24" fill="none"><path d="M6 9l6 6 6-6" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/></svg>
+            </button>
+            <ul class="dropdown__menu">
+              <li class="dropdown__option" data-value="Under 13">Under 13</li>
+              <li class="dropdown__option" data-value="13–15">13–15</li>
+              <li class="dropdown__option" data-value="16–18">16–18</li>
+              <li class="dropdown__option" data-value="19–24">19–24</li>
+              <li class="dropdown__option" data-value="25+">25+</li>
+            </ul>
+          </div>
+        </div>
+
+        <!-- Q2 -->
+        <div class="q" data-question="level">
+          <label class="q__label">What's your current Python level?</label>
+          <div class="dropdown" data-dropdown="level">
+            <button type="button" class="dropdown__trigger">
+              <span class="dropdown__value">Select your level</span>
+              <svg class="dropdown__arrow" viewBox="0 0 24 24" fill="none"><path d="M6 9l6 6 6-6" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/></svg>
+            </button>
+            <ul class="dropdown__menu">
+              <li class="dropdown__option" data-value="I have never learned Python">I have never learned Python</li>
+              <li class="dropdown__option" data-value="I know a little about Python">I know a little about Python</li>
+              <li class="dropdown__option" data-value="I know Python basics">I know Python basics</li>
+              <li class="dropdown__option" data-value="I can build simple projects">I can build simple projects</li>
+            </ul>
+          </div>
+        </div>
+
+        <!-- Q3 -->
+        <div class="q" data-question="goal">
+          <label class="q__label">Why do you want to learn Python?</label>
+          <div class="dropdown" data-dropdown="goal">
+            <button type="button" class="dropdown__trigger">
+              <span class="dropdown__value">Select your goal</span>
+              <svg class="dropdown__arrow" viewBox="0 0 24 24" fill="none"><path d="M6 9l6 6 6-6" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/></svg>
+            </button>
+            <ul class="dropdown__menu">
+              <li class="dropdown__option" data-value="I want to start programming">I want to start programming</li>
+              <li class="dropdown__option" data-value="I want to build projects">I want to build projects</li>
+              <li class="dropdown__option" data-value="I want to prepare for future work">I want to prepare for future work</li>
+              <li class="dropdown__option" data-value="I want to improve my skills">I want to improve my skills</li>
+            </ul>
+          </div>
+        </div>
+
+        <!-- Q4 -->
+        <div class="q" data-question="time">
+          <label class="q__label">How much time can you study each day?</label>
+          <div class="dropdown" data-dropdown="time">
+            <button type="button" class="dropdown__trigger">
+              <span class="dropdown__value">Select your study time</span>
+              <svg class="dropdown__arrow" viewBox="0 0 24 24" fill="none"><path d="M6 9l6 6 6-6" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/></svg>
+            </button>
+            <ul class="dropdown__menu">
+              <li class="dropdown__option" data-value="15 minutes">15 minutes</li>
+              <li class="dropdown__option" data-value="30 minutes">30 minutes</li>
+              <li class="dropdown__option" data-value="1 hour">1 hour</li>
+              <li class="dropdown__option" data-value="More than 2 hours">More than 2 hours</li>
+            </ul>
+          </div>
+        </div>
+
+        <!-- Q5 -->
+        <div class="q" data-question="schedule">
+          <label class="q__label">When do you prefer to study?</label>
+          <div class="dropdown" data-dropdown="schedule">
+            <button type="button" class="dropdown__trigger">
+              <span class="dropdown__value">Select your preferred time</span>
+              <svg class="dropdown__arrow" viewBox="0 0 24 24" fill="none"><path d="M6 9l6 6 6-6" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/></svg>
+            </button>
+            <ul class="dropdown__menu">
+              <li class="dropdown__option" data-value="Morning">Morning</li>
+              <li class="dropdown__option" data-value="Afternoon">Afternoon</li>
+              <li class="dropdown__option" data-value="Evening">Evening</li>
+              <li class="dropdown__option" data-value="Night">Night</li>
+            </ul>
+          </div>
+        </div>
+
+        <!-- Q6 -->
+        <div class="q" data-question="assistant">
+          <label class="q__label">Would you like to use the Manaru AI Assistant?</label>
+          <div class="dropdown" data-dropdown="assistant">
+            <button type="button" class="dropdown__trigger">
+              <span class="dropdown__value">Select an option</span>
+              <svg class="dropdown__arrow" viewBox="0 0 24 24" fill="none"><path d="M6 9l6 6 6-6" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/></svg>
+            </button>
+            <ul class="dropdown__menu">
+              <li class="dropdown__option" data-value="Yes, help me learn faster">Yes, help me learn faster</li>
+              <li class="dropdown__option" data-value="No, I'll learn on my own">No, I'll learn on my own</li>
+            </ul>
+          </div>
+        </div>
+
+        <button type="submit" class="continue-btn" id="continueBtn" disabled>
+          <span>Continue</span>
+          <svg viewBox="0 0 24 24" fill="none"><path d="M5 12h14M13 6l6 6-6 6" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"/></svg>
+        </button>
+
+      </form>
+    </div>
+  </main>
+
+</div>
+
+<script src="ux.js"></script>
+</body>
+</html>
